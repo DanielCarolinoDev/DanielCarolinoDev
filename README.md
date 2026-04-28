@@ -1,16 +1,115 @@
-## Hi there 👋
+<h1 align="center">
+  <b>👋🏻 Prazer Daniel de Godoy Carolino</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="http://link.mercadopago.com.br/danielcarolino">
+    <img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" alt="paypal" />
+  </a>
+</h1>
 
-<!--
-**DanielCarolinoDev/DanielCarolinoDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+<h3 align="center"><b>🎓 Tecnólogo em Desenvolvimento de Software Multiplataforma - FATEC de Araras</b></h3>
+<br>
+<h3 align="center"><b>“Seja uma referência de qualidade. As pessoas não estão acostumadas a ambientes </b></h3>
+<h3 align="center"><b>onde a excelência é esperada”. Steve Jobs 🖥️</b></h3>
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/DanielCarolinoDev?tab=repositories&sort=stargazers">
+    <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/DanielCarolinoDev?color=55960c&style=for-the-badge&labelColor=488207&logo=star" />
+  </a>
+  <a href="https://github.com/DanielCarolinoDev?tab=followers">
+    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/DanielCarolinoDev?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" />
+  </a>
+</p>
+
+<h3 align="left">🤝🏻 Conecte-se comigo:</h3>
+<div align="left">
+  <a href="mailto:daniel.carolino@gmail.com" target="blank">
+    <img align="center" src="https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" height="40" />
+  </a>
+  <a href="https://github.com/DanielCarolinoDev" target="blank">
+    <img align="center" src="https://img.shields.io/badge/-Github-000?style=flat-square&logo=github&logoColor=white" height="40" />
+  </a>
+  <a href="https://www.linkedin.com/in/danielcarolino/" target="blank">
+    <img align="center" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="40" />
+  </a>
+  <a href="https://api.whatsapp.com/send/?phone=5519996300297&text=Ol%C3%A1,%20visitei%20seu%20Github&type=phone_number&app_absent=0" target="blank">
+    <img align="center" src="https://img.shields.io/badge/-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" height="40" />
+  </a>
+</div>
+
+
+<br>
+
+<h3 align="left">🧠 Linguagens de Programação & Marcação:</h3>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" />
+</div>
+
+<h3 align="left">🧱 Frameworks & Runtimes:</h3>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="50" />
+</div>
+
+<h3 align="left">🛠️ Ferramentas e IDEs:</h3>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="50" />
+</div>
+
+<h3 align="left">🗄️ Banco de Dados, Containers & Servidores:</h3>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="50" />
+</div>
+
+<br>
+
+<div align="center">
+  <h3><b>GitHub Estatísticas</b></h3>
+  <a href="https://github.com/DanielCarolinoDev">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DanielCarolinoDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielCarolinoDev&layout=compact&langs_count=7&theme=radical" />
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <h3><b>Estatísticas de sequências</b></h3>
+  <a href="https://git.io/streak-stats">
+    <img src="http://github-readme-streak-stats.herokuapp.com?user=DanielCarolinoDev&theme=dark&date_format=j%20M%5B%20Y%5D&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" />
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <h3><b>Gráfico de contribuição</b></h3>
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img alt="DanielCarolino89's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=DanielCarolinoDev&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
+  </a>
+</div>
+
+<h3 align="center"><b>Acessos ao perfil</b></h3>
+<p align="center">
+  <img align="center" src="https://profile-counter.glitch.me/DanielCarolinoDev/count.svg" />
+</p>
+<br>
+
+
+
